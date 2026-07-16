@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #111111;
+  color: #ffffff;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.movie-list {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+  padding: 24px 40px;
+}
+
+.no-results {
+  text-align: center;
+  padding: 60px 20px;
+  color: #aaaaaa;
+  font-size: 18px;
+}
+
+@media (max-width: 600px) {
+  .movie-list {
+    padding: 16px;
+    gap: 16px;
+  }
+}
